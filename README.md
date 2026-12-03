@@ -21,6 +21,7 @@ These projects are directly tied to Hermes Agent or are explicitly useful for He
 *   **[xaspx/hermes-control-interface](https://github.com/xaspx/hermes-control-interface):** Self-hosted Hermes control interface candidate for terminal access, files, sessions, cron jobs, token analytics, logs, and multi-agent management.
 *   **[outsourc-e/hermes-workspace](https://github.com/outsourc-e/hermes-workspace):** Hermes-native workspace concept for orchestrator chat, multi-agent coordination, Kanban-style task flow, reports, inbox, and worker/session views.
 *   **[nesquena/hermes-webui](https://github.com/nesquena/hermes-webui):** Mobile-friendly Hermes web UI for lightweight browser control from desktop or phone over a private network.
+*   **[tech-team-up/techteamup](https://github.com/tech-team-up/techteamup):** Self-hosted task workspace for Hermes Agent where every job is a task with its own Hermes session, a plain-words timeline of each step and a status, with approvals and phone alerts.
 
 ## 🛠 Mission Control & Agent Fleet Inspiration
 These projects are not necessarily Hermes-specific, but provide strong patterns for dashboards, orchestration, observability, and business-process agents.
